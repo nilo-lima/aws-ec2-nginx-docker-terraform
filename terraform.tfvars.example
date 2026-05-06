@@ -1,0 +1,11 @@
+# Copie este arquivo para terraform.tfvars e preencha com os valores do seu ambiente.
+# ATENÇÃO: terraform.tfvars está no .gitignore e nunca deve ser versionado.
+
+project_name      = "meu-projeto"           # Prefixo único para este projeto
+security_group_id = "sg-xxxxxxxxxxxxxxxxx"  # ID do Security Group existente na sua conta
+ssm_iam_role_name = "nome-da-sua-role-ssm"  # Nome da IAM Role com AmazonSSMManagedInstanceCore
+
+# Opcionais — descomente para sobrescrever os defaults
+# aws_region    = "us-east-1"
+# instance_type = "t3.micro"
+# key_pair_name = "nome-do-seu-key-pair"    # Deixe comentado para usar apenas SSM

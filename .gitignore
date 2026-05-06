@@ -1,0 +1,26 @@
+# Claude Files — não versionar arquivos relacionados ao Claude, como diretórios e arquivos de configuração específicos do Claude
+.claude/
+CLAUDE.*
+
+# Terraform state — environment-specific, não versionar para backends locais
+terraform.tfstate
+terraform.tfstate.backup
+
+# Provider cache — regenerado por terraform init
+.terraform/
+
+# Arquivos de variáveis com valores sensíveis
+*.tfvars
+*.tfvars.json
+
+# Arquivos de override — customizações locais do desenvolvedor
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+
+# Crash logs
+crash.log
+crash.*.log
+
+# Nota: .terraform.lock.hcl deve ser versionado para garantir versões consistentes de providers
